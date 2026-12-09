@@ -1,2 +1,15 @@
-# scratch_costume_duper
-Adds a little button at the bottom of the screen by the purple button that, when turned on, duplicates the current costume you're editing until you turn it off.
+# Scratch Costume Duplicator
+
+Adds an **Auto-duplicate** toggle beside Scratch's costume picker. Turning it on
+duplicates the selected costume, then creates another copy whenever Scratch
+updates that costume's thumbnail. Turn it off to stop duplicating.
+
+## Install
+
+1. Download this repository as a ZIP and extract it.
+2. Open `chrome://extensions` in Chrome and enable **Developer mode**.
+3. Choose **Load unpacked** and select the extracted repository folder.
+4. Open or refresh a Scratch project, then select **Costumes** in the editor.
+
+The extension uses Chrome's cross-platform extension APIs and works in Chrome on
+ChromeOS, Windows, and Linux.
