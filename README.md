@@ -4,6 +4,9 @@ Adds an **Auto-duplicate** toggle beside Scratch's costume picker. Turning it on
 duplicates the selected costume, then creates another copy whenever Scratch
 updates that costume's thumbnail. Turn it off to stop duplicating.
 
+It's helpful for animating and any other time you want to make repeated costume
+copies.
+
 ## Install
 
 1. Download this repository as a ZIP and extract it.
