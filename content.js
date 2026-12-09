@@ -51,7 +51,9 @@
 
       if (duplicateOption) {
         duplicateOption.click();
-        button.title = "Automatically duplicate the selected costume when it changes";
+        button.title = enabled
+          ? "Automatic duplication is on; click to turn it off"
+          : "Automatic duplication is off; click to turn it on";
       } else {
         button.title = "Could not find Scratch's Duplicate option";
       }
@@ -92,13 +94,19 @@
     const button = document.createElement("button");
     button.id = buttonId;
     button.type = "button";
-    button.textContent = "Auto-duplicate: Off";
+    button.textContent = "⧉";
     button.title = "Automatically duplicate the selected costume when it changes";
-    button.setAttribute("aria-label", "Toggle automatic costume duplication");
+    button.setAttribute("aria-label", "Enable automatic costume duplication");
     button.setAttribute("aria-pressed", "false");
     button.addEventListener("click", () => {
       enabled = !enabled;
-      button.textContent = `Auto-duplicate: ${enabled ? "On" : "Off"}`;
+      button.title = enabled
+        ? "Automatic duplication is on; click to turn it off"
+        : "Automatic duplication is off; click to turn it on";
+      button.setAttribute(
+        "aria-label",
+        `${enabled ? "Disable" : "Enable"} automatic costume duplication`
+      );
       button.setAttribute("aria-pressed", String(enabled));
       button.classList.toggle("scratch-costume-duplicator-on", enabled);
       if (enabled) {
