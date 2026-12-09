@@ -1,0 +1,29 @@
+#scratch-costume-duplicator {
+  align-items: center;
+  background: #855cd6;
+  border: 0;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font: 500 19px/1 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  justify-content: center;
+  margin-left: 6px;
+  min-height: 36px;
+  min-width: 36px;
+  padding: 0;
+  white-space: nowrap;
+}
+
+#scratch-costume-duplicator:hover {
+  background: #774dc8;
+}
+
+#scratch-costume-duplicator.scratch-costume-duplicator-on {
+  background: #4c97ff;
+}
+
+#scratch-costume-duplicator:focus-visible {
+  outline: 2px solid #4c97ff;
+  outline-offset: 2px;
+}

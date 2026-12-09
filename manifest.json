@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Scratch Costume Duplicator",
+  "version": "1.0.0",
+  "description": "Adds a button to duplicate the costume currently selected in the Scratch editor.",
+  "content_scripts": [
+    {
+      "matches": ["https://scratch.mit.edu/projects/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
